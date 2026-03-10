@@ -1,0 +1,57 @@
+/* remove margens padrão do navegador */
+body{
+    margin:0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color:rgb(196, 139, 226);
+    color:rgb(68, 21, 111);
+    text-align: center;
+}
+/* cabeçalhodo site*/
+header{
+    background-color:mediumpurple;
+    padding:20px;
+    text-align: center;
+}
+/* menu */
+nav a{
+    color: rgb(200, 172, 226);
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+/* efeito quando passa o mouse*/
+nav a:hover{
+    color: rgb(62, 13, 108);
+}
+/* área principal*/
+main{
+    padding: 70px;
+}
+/* caixa de cada jogo */
+.game{
+    background-color:mediumpurple;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 30px;
+}
+/* titulo do jogo */
+.game h2{
+    color: rgb(62, 13, 108);
+}
+/* botão */
+button{
+    background-color: rgb(226, 168, 240);
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 30px;
+}
+/*efeito no botão */
+button:hover{
+    background-color: rgba(156, 115, 179, 0.487);
+}
+/* rodapé */
+footer{
+    background-color: rgb(196, 139, 226);
+    text-align: center;
+    padding: 10px;
+}
